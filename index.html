@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Mosquée Nioro Du Rip - Construction d'une Mosquée et Écoles Coraniques</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mosque"></i>
+                <span data-key="siteName">Mosquée Nioro Du Rip</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#accueil" class="nav-link" data-key="navHome">Accueil</a>
+                <a href="#projet" class="nav-link" data-key="navProject">Le Projet</a>
+                <a href="#imam" class="nav-link" data-key="navImam">Imam</a>
+                <a href="#galerie" class="nav-link" data-key="navGallery">Galerie</a>
+                <a href="#don" class="nav-link" data-key="navDonate">Faire un Don</a>
+            </div>
+            <div class="language-toggle">
+                <button class="lang-btn" id="langToggle">
+                    <i class="fas fa-globe"></i>
+                    <span>العربية</span>
+                </button>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <!-- Titre principal centré -->
+                <div class="hero-header">
+                    <h1 class="hero-title">
+                        <span class="arabic-opening">بسم الله الرحمن الرحيم</span>
+                        <span class="main-title" data-key="heroTitle">Construction de la Mosquée de Nioro Du Rip</span>
+                    </h1>
+                    <p class="hero-subtitle" data-key="heroSubtitle">
+                        Un lieu de culte et d'éducation pour renforcer la foi et la connaissance dans notre communauté
+                    </p>
+                </div>
+
+                <!-- Layout en deux colonnes -->
+                <div class="hero-layout">
+                    <!-- Colonne gauche : Stats et boutons -->
+                    <div class="hero-left">
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">20M</div>
+                                <div class="stat-label" data-key="statRequired">FCFA Requis</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">1</div>
+                                <div class="stat-label" data-key="statMosque">Mosquée</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">2</div>
+                                <div class="stat-label" data-key="statClassrooms">Salles de Classe</div>
+                            </div>
+                        </div>
+
+                        <div class="hero-buttons">
+                            <a href="https://wa.me/22177955061?text=Assalam%20alaykoum%20Imam%20Khadim.%20Je%20souhaite%20discuter%20du%20projet%20de%20mosquée%20à%20Nioro%20Du%20Rip."
+                               class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <span data-key="btnWhatsapp">Parler à l'Imam Khadim</span>
+                            </a>
+                            <a href="#don" class="btn btn-secondary">
+                                <i class="fas fa-heart"></i>
+                                <span data-key="btnDonate">Faire un Don</span>
+                            </a>
+                            <a href="#projet" class="btn btn-outline">
+                                <i class="fas fa-info-circle"></i>
+                                <span data-key="btnDiscover">Découvrir le Projet</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne droite : Card de don rapide -->
+                    <div class="hero-right">
+                        <div class="quick-donation-card">
+                            <div class="card-header">
+                                <h3 data-key="quickDonationTitle">Don Rapide</h3>
+                                <div class="urgency-badge" data-key="urgentBadge">Urgent</div>
+                            </div>
+                            <div class="payment-options">
+                                <div class="payment-row">
+                                    <div class="payment-logo">
+                                        <img src="icone/orangemoney.png" alt="Orange Money" class="payment-logo-img">
+                                        <span>Orange Money</span>
+                                    </div>
+                                    <div class="payment-number-container">
+                                        <div class="payment-number">+221 77 955 01 61</div>
+                                        <button class="copy-btn" data-number="+22177955061">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="payment-row">
+                                    <div class="payment-logo">
+                                        <img src="icone/wave.png" alt="Wave" class="payment-logo-img">
+                                        <span>Wave</span>
+                                    </div>
+                                    <div class="payment-number-container">
+                                        <div class="payment-number">+221 77 955 01 61</div>
+                                        <button class="copy-btn" data-number="+22177955061">
+                                            <i class="fas fa-copy"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="donation-note">
+                                <small data-key="donationNote">Nous acceptons aussi ciment, fer et matériaux</small>
+                            </div>
+                        </div>
+
+                        <!-- Progress mini dans la card -->
+                        <div class="hero-progress">
+                            <div class="progress-info">
+                                <span class="progress-label" data-key="progressLabel">Collecté</span>
+                                <span class="progress-amount">1.5M / 20M FCFA</span>
+                            </div>
+                            <div class="mini-progress-bar">
+                                <div class="mini-progress-fill" style="width: 7.5%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Projet Section -->
+    <section id="projet" class="project-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-key="projectTitle">Le Projet</h2>
+                <p data-key="projectSubtitle">Une initiative pour la communauté musulmane de Nioro Du Rip</p>
+            </div>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="card-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3 data-key="mosqueTitle">Mosquée Principale</h3>
+                    <p data-key="mosqueDescription">Construction d'une mosquée spacieuse pour accueillir les fidèles lors des prières quotidiennes et des grands rassemblements religieux.</p>
+                    <ul>
+                        <li data-key="mosqueFeature1">Architecture traditionnelle islamique</li>
+                        <li data-key="mosqueFeature2">Capacité d'accueil élargie</li>
+                        <li data-key="mosqueFeature3">Espaces pour hommes et femmes</li>
+                        <li data-key="mosqueFeature4">Système d'éclairage et ventilation moderne</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-icon">
+                        <i class="fas fa-book-quran"></i>
+                    </div>
+                    <h3 data-key="schoolTitle">École Coranique</h3>
+                    <p data-key="schoolDescription">Deux salles de classe dédiées à l'apprentissage du Saint Coran et des sciences islamiques pour les enfants et adultes de la communauté.</p>
+                    <ul>
+                        <li data-key="schoolFeature1">Enseignement du Coran</li>
+                        <li data-key="schoolFeature2">Sciences islamiques</li>
+                        <li data-key="schoolFeature3">Langue arabe</li>
+                        <li data-key="schoolFeature4">Éducation religieuse complète</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-key="centerTitle">Centre Communautaire</h3>
+                    <p data-key="centerDescription">Un espace pour renforcer les liens communautaires et organiser des événements religieux et éducatifs.</p>
+                    <ul>
+                        <li data-key="centerFeature1">Événements communautaires</li>
+                        <li data-key="centerFeature2">Conférences religieuses</li>
+                        <li data-key="centerFeature3">Activités éducatives</li>
+                        <li data-key="centerFeature4">Rassemblements familiaux</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <h3 data-key="progressTitle">État d'Avancement du Projet</h3>
+                <div class="progress-items">
+                    <div class="progress-item completed">
+                        <div class="progress-icon">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="progress-content">
+                            <h4 data-key="progress1Title">Acquisition du Terrain</h4>
+                            <p data-key="progress1Desc">Parcelle acquise et clôturée</p>
+                        </div>
+                    </div>
+                    <div class="progress-item completed">
+                        <div class="progress-icon">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="progress-content">
+                            <h4 data-key="progress2Title">Début des Travaux</h4>
+                            <p data-key="progress2Desc">Construction démarrée</p>
+                        </div>
+                    </div>
+                    <div class="progress-item in-progress">
+                        <div class="progress-icon">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <div class="progress-content">
+                            <h4 data-key="progress3Title">Fondations et Structure</h4>
+                            <p data-key="progress3Desc">Travaux en cours</p>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="progress-content">
+                            <h4 data-key="progress4Title">Finition et Aménagement</h4>
+                            <p data-key="progress4Desc">À venir</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Imam Section -->
+    <section id="imam" class="imam-section">
+        <div class="container">
+            <div class="imam-content">
+                <div class="imam-image">
+                    <img src="image/Khadim Sadiq Seck.jpeg" alt="Khadim Sadiq Seck - Imam">
+                    <div class="imam-quote">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                </div>
+                <div class="imam-info">
+                    <h2 data-key="imamName">Khadim Sadiq Seck</h2>
+                    <p class="imam-title" data-key="imamRole">Imam et Responsable du Projet</p>
+
+                    <div class="imam-bio">
+                        <h3 data-key="imamJourneyTitle">Parcours Religieux</h3>
+                        <div class="bio-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong data-key="bio1Title">Formation initiale à Salem</strong>
+                                <p data-key="bio1Desc">Apprentissage et mémorisation du Saint Coran dans sa région natale de Salem</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <strong data-key="bio2Title">Études à Touba</strong>
+                                <p data-key="bio2Desc">Approfondissement des sciences islamiques dans les cercles d'études de la ville sainte de Touba</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <strong data-key="bio3Title">Formation en Mauritanie</strong>
+                                <p data-key="bio3Desc">Perfectionnement des connaissances religieuses en Mauritanie</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-item">
+                            <i class="fas fa-mosque"></i>
+                            <div>
+                                <strong data-key="bio4Title">Service à la Mosquée Ibn Taymiyyah</strong>
+                                <p data-key="bio4Desc">6 années d'expérience en tant qu'imam et enseignant du Coran à Ambouro</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section id="galerie" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-key="galleryTitle">Galerie du Projet</h2>
+                <p data-key="gallerySubtitle">Suivez l'évolution de la construction</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image/WhatsApp Image 2025-12-19 at 14.09.58.jpeg" alt="Travaux de construction">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <p data-key="gallery1">Début des fondations</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/WhatsApp Image 2025-12-19 at 14.09.59.jpeg" alt="Avancement du chantier">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <p data-key="gallery2">Structure en cours</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/WhatsApp Image 2025-12-19 at 14.09.59 (1).jpeg" alt="Vue du terrain">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <p data-key="gallery3">Terrain clôturé</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item video-item">
+                    <video controls poster="">
+                        <source src="image/WhatsApp Video 2025-12-17 at 22.26.27.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la lecture vidéo.
+                    </video>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-play"></i>
+                        <p data-key="gallery4">Visite du chantier</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item video-item">
+                    <video controls poster="">
+                        <source src="image/WhatsApp Video 2025-12-19 at 14.10.00.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la lecture vidéo.
+                    </video>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-play"></i>
+                        <p data-key="gallery5">Progression des travaux</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Don Section - Version propre et moderne -->
+    <section id="don" class="donation-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-key="donationTitle">Soutenez Notre Projet</h2>
+                <p data-key="donationSubtitle">Votre contribution permettra de concrétiser ce projet communautaire</p>
+            </div>
+
+            <!-- Barre de progression simple -->
+            <div class="funding-progress-simple">
+                <div class="progress-stats">
+                    <div class="stat-box">
+                        <span class="amount">1,500,000 FCFA</span>
+                        <span class="label" data-key="raisedAmount">Collectés</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="amount">20,000,000 FCFA</span>
+                        <span class="label" data-key="goalAmount">Objectif</span>
+                    </div>
+                </div>
+                <div class="progress-bar-simple">
+                    <div class="progress-fill-simple" style="width: 7.5%"></div>
+                </div>
+            </div>
+
+            <!-- Moyens de paiement - Version clean -->
+            <div class="payment-methods-clean">
+                <h3 data-key="paymentTitle">Moyens de Paiement</h3>
+                <div class="payment-options-grid">
+                    <!-- Orange Money -->
+                    <div class="payment-option orange-money">
+                        <div class="payment-logo-container">
+                            <img src="icone/orangemoney.png" alt="Orange Money" class="payment-logo">
+                        </div>
+                        <div class="payment-info">
+                            <h4 data-key="orangeMoneyTitle">Orange Money</h4>
+                            <div class="payment-number">+221 77 955 01 61</div>
+                            <button class="copy-btn-clean" data-number="+22177955061">
+                                <i class="fas fa-copy"></i> Copier
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Wave -->
+                    <div class="payment-option wave">
+                        <div class="payment-logo-container">
+                            <img src="icone/wave.png" alt="Wave" class="payment-logo">
+                        </div>
+                        <div class="payment-info">
+                            <h4 data-key="waveTitle">Wave</h4>
+                            <div class="payment-number">+221 77 955 01 61</div>
+                            <button class="copy-btn-clean" data-number="+22177955061">
+                                <i class="fas fa-copy"></i> Copier
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Virement Bancaire -->
+                    <div class="payment-option bank">
+                        <div class="payment-logo-container">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="payment-info">
+                            <h4 data-key="bankTransfer">Virement Bancaire</h4>
+                            <div class="payment-desc">RIB disponible sur demande</div>
+                            <a href="https://wa.me/22177955061?text=Assalam%20alaykoum%20Imam%20Khadim.%20Je%20souhaite%20les%20coordonnées%20bancaires."
+                               class="contact-btn-clean" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Demander le RIB
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Don Matériaux -->
+                    <div class="payment-option materials">
+                        <div class="payment-logo-container">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <div class="payment-info">
+                            <h4 data-key="materialDonation">Don en Matériaux</h4>
+                            <div class="payment-desc">Ciment, fer, briques, etc.</div>
+                            <a href="https://wa.me/22177955061?text=Assalam%20alaykoum%20Imam%20Khadim.%20Je%20souhaite%20faire%20un%20don%20en%20matériaux."
+                               class="contact-btn-clean" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Contacter
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact WhatsApp principal -->
+                <div class="whatsapp-main-contact">
+                    <div class="whatsapp-content">
+                        <div class="whatsapp-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="whatsapp-text">
+                            <h4 data-key="whatsappContact">Parlez directement à l'Imam Khadim</h4>
+                            <p>Pour toute question ou coordination de don</p>
+                        </div>
+                        <a href="https://wa.me/22177955061?text=Assalam%20alaykoum%20Imam%20Khadim."
+                           class="whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+221 77 955 01 61</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4 data-key="contactAddress">Adresse</h4>
+                        <p>Nioro Du Rip, Sénégal</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4 data-key="contactPhone">Téléphone</h4>
+                        <p>+221 XX XXX XX XX</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4 data-key="contactEmail">Email</h4>
+                        <p>mosquee.nioro@email.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>
+                        <i class="fas fa-mosque"></i>
+                        <span data-key="siteName">Mosquée Nioro Du Rip</span>
+                    </h3>
+                    <p data-key="footerDescription">Un projet communautaire pour renforcer la foi et l'éducation islamique dans notre localité.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-key="footerProjectTitle">Le Projet</h4>
+                    <ul>
+                        <li><a href="#projet" data-key="footerPresentation">Présentation</a></li>
+                        <li><a href="#galerie" data-key="footerGallery">Galerie Photos</a></li>
+                        <li><a href="#don" data-key="footerDonate">Faire un Don</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-key="footerContactTitle">Contact</h4>
+                    <ul>
+                        <li>Nioro Du Rip, Sénégal</li>
+                        <li>+221 XX XXX XX XX</li>
+                        <li>mosquee.nioro@email.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-key="copyright">&copy; 2024 Projet Mosquée Nioro Du Rip. Tous droits réservés.</p>
+                <div class="arabic-footer">
+                    <span>وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal pour galerie -->
+    <div id="galleryModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+            <video id="modalVideo" controls style="display: none;">
+                <source src="" type="video/mp4">
+            </video>
+        </div>
+        <div class="modal-nav">
+            <button class="modal-prev">&lt;</button>
+            <button class="modal-next">&gt;</button>
+        </div>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
