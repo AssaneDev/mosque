@@ -612,7 +612,7 @@ function showCopySuccess(button) {
 
 // Message de bienvenue dans la console
 console.log(`
-🕌 Bienvenue sur le site du projet Mosquée Nioro Du Rip
+🕌 Bienvenue sur le site du projet Mosquée de l'Ami intime d'Allah Ibrahim (paix sur lui)
 📱 Mobile-first design avec animations fluides
 💚 Développé avec amour pour la communauté
 🌐 Site bilingue français-arabe avec switch de langue

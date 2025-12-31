@@ -1,8 +1,8 @@
-// Système de traduction pour le site de la Mosquée Nioro Du Rip
+// Système de traduction pour le site de la Mosquée de l'Ami intime d'Allah Ibrahim (paix sur lui)
 const translations = {
     fr: {
         // Navigation
-        siteName: "Mosquée Nioro Du Rip",
+        siteName: "مسجد خليل الله إبراهيم عليه السلام",
         navHome: "Accueil",
         navProject: "Le Projet",
         navImam: "Imam",
@@ -10,7 +10,7 @@ const translations = {
         navDonate: "Faire un Don",
 
         // Hero Section
-        heroTitle: "Construction de la Mosquée de Nioro Du Rip",
+        heroTitle: "Construction de la Mosquée de l'Ami intime d'Allah Ibrahim (paix sur lui)",
         heroSubtitle: "Un lieu de culte et d'éducation pour renforcer la foi et la connaissance dans notre communauté",
         statRequired: "FCFA Requis",
         statMosque: "Mosquée",
@@ -158,12 +158,12 @@ const translations = {
         footerGallery: "Galerie Photos",
         footerDonate: "Faire un Don",
         footerContactTitle: "Contact",
-        copyright: "© 2024 Projet Mosquée Nioro Du Rip. Tous droits réservés."
+        copyright: "© 2024 Projet Mosquée de l'Ami intime d'Allah Ibrahim (paix sur lui). Tous droits réservés."
     },
 
     ar: {
         // Navigation
-        siteName: "مسجد نيورو دو ريب",
+        siteName: "مسجد خليل الله إبراهيم عليه السلام",
         navHome: "الرئيسية",
         navProject: "المشروع",
         navImam: "الإمام",
