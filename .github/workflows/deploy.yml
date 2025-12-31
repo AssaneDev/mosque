@@ -1,0 +1,46 @@
+name: Déploiement sur VPS
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Déployer sur VPS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupération du code
+        uses: actions/checkout@v4
+
+      - name: Configuration SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.MOSQUEE_PKEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H ${{ secrets.VPS_HOST }} >> ~/.ssh/known_hosts
+
+      - name: Déploiement des fichiers via rsync
+        run: |
+          rsync -avz --delete \
+            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no" \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='cv.txt' \
+            --exclude='README.md' \
+            ./ ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}:${{ secrets.VPS_PATH }}
+
+      - name: Nettoyage
+        if: always()
+        run: |
+          rm -f ~/.ssh/deploy_key
+
+      - name: Notification de succès
+        if: success()
+        run: echo "✅ Déploiement réussi sur le VPS !"
+
+      - name: Notification d'échec
+        if: failure()
+        run: echo "❌ Échec du déploiement"

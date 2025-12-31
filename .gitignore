@@ -1,0 +1,25 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+*~
+
+# Fichiers de configuration locale
+.env
+.env.local
+
+# Fichiers de développement
+cv.txt
+node_modules/
+.vscode/
+.idea/
+
+# Fichiers de déploiement SSH (sécurité)
+*.pem
+*.key
+deploy_key
