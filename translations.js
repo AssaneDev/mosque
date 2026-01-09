@@ -38,7 +38,7 @@ const translations = {
         mosqueFeature4: "Système d'éclairage et ventilation moderne",
 
         // School Card
-        schoolTitle: "École Coranique",
+        schoolTitle: "Institut Abou Bakr Al-Siddiq, que Dieu l'agrée",
         schoolDescription: "Deux salles de classe dédiées à l'apprentissage du Saint Coran et des sciences islamiques pour les enfants et adultes de la communauté.",
         schoolFeature1: "Enseignement du Coran",
         schoolFeature2: "Sciences islamiques",
@@ -65,7 +65,7 @@ const translations = {
         progress4Desc: "À venir",
 
         // Imam Section
-        imamName: "Khadim Sadiq Seck",
+        imamName: "Modou Kabir Khadim Seck",
         imamRole: "Imam et Responsable du Projet",
         imamJourneyTitle: "Parcours Religieux",
         bio1Title: "Formation initiale à Salem",
@@ -171,7 +171,7 @@ const translations = {
         navDonate: "تبرع",
 
         // Hero Section
-        heroTitle: "بناء مسجد نيورو دو ريب",
+        heroTitle: "بناء مسجد خليل الله إبراهيم عليه السلام",
         heroSubtitle: "مكان للعبادة والتعليم لتعزيز الإيمان والمعرفة في مجتمعنا",
         statRequired: "فرنك أفريقي مطلوب",
         statMosque: "مسجد",
@@ -199,7 +199,7 @@ const translations = {
         mosqueFeature4: "نظام إضاءة وتهوية حديث",
 
         // School Card
-        schoolTitle: "مدرسة قرآنية",
+        schoolTitle: "معهد أبو بكر الصديق رضي الله عنه",
         schoolDescription: "قاعتا دراسة مخصصتان لتعلم القرآن الكريم والعلوم الإسلامية للأطفال والبالغين.",
         schoolFeature1: "تعليم القرآن",
         schoolFeature2: "العلوم الإسلامية",
@@ -319,7 +319,7 @@ const translations = {
         footerGallery: "معرض الصور",
         footerDonate: "تبرع",
         footerContactTitle: "اتصل بنا",
-        copyright: "© 2024 مشروع مسجد نيورو دو ريب. جميع الحقوق محفوظة."
+        copyright: "© 2024 مشروع مسجد خليل الله إبراهيم عليه السلام. جميع الحقوق محفوظة."
     }
 };
 
