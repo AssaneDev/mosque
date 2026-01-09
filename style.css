@@ -420,14 +420,18 @@ body {
 }
 
 .nav-logo .logo-img {
-    height: 35px;
-    width: auto;
+    height: 35px !important;
+    max-height: 35px !important;
+    width: auto !important;
+    max-width: 35px !important;
     object-fit: contain;
 }
 
 .footer-section h3 .logo-img {
-    height: 30px;
-    width: auto;
+    height: 30px !important;
+    max-height: 30px !important;
+    width: auto !important;
+    max-width: 30px !important;
     object-fit: contain;
     vertical-align: middle;
 }
